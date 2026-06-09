@@ -37,4 +37,4 @@ The official brand website, portfolio, and future product catalog for Lupa Lunar
 
 - Website: [lupalunaris.com](https://lupalunaris.com)
 - LinkedIn: [Jennifer Paulis](https://www.linkedin.com/in/jennifer-paulis-0567b626b/)
-- Email: [info@lupalunaris.com](mailto:info@lupalunaris.com)
+- Email: [jennifer@lupalunaris.com](mailto:jennifer@lupalunaris.com)
